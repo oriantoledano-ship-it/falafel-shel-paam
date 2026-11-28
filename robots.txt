@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oriantoledano-ship-it.github.io/falafel-shel-paam/sitemap.xml
